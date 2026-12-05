@@ -1,0 +1,9 @@
+---
+title: Patrik Rorsman and Herbert Gaisano’s Lectures at the 24th China International Talent Exchange Conference
+image: images/shanghai.jpg
+author: dengyawen
+tags: conference
+---
+
+November 11th–13th – The 24th China International Talent Exchange Conference was held in Shanghai under the theme “Bringing Together Global Talent for Win-Win Cooperation.” Co-hosted by the Ministry of Human Resources and Social Security and the Shanghai Municipal People’s Government, the conference brought together international experts to promote scientific exchange and collaboration.
+During the conference, Patrik Rorsman, Professor at the University of Oxford, UK, and Herbert Gaisano, Professor at the University of Toronto, Canada, delivered lectures on recent advances in pancreatic islet biology. Professor Rorsman discussed the role of fusion pore dynamics in regulating insulin granule exocytosis. He highlighted how the size and expansion of fusion pores determine the release of molecules of different sizes from secretory granules, and how alterations in these processes may contribute to impaired insulin secretion in diabetes. Professor Gaisano presented recent findings from high-resolution live-cell imaging of human pancreatic tissue slices, focusing on three aspects of diabetes islet biology. He discussed the inhibitory role of Syntaxin-2 in insulin granule exocytosis, the recruitment of immune T cells and their involvement in β-cell injury, and the contribution of abnormal pancreatic ductal secretions to β-cell dysfunction in cystic fibrosis-related diabetes. Together, these lectures provided new insights into the mechanisms underlying pancreatic islet function and dysfunction in diabetes.
