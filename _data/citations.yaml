@@ -496,3 +496,26 @@
   orcid: 0000-0002-1761-6018
   plugin: orcid.py
   file: orcid.yaml
+- id: doi:10.1016/j.cels.2026.101787
+  title: Size-dependent islet remodeling and extra-islet endocrine cluster expansion
+    in type 2 diabetes
+  authors:
+  - Tengli Liu
+  - Rui Liang
+  - Lanqiu Zhang
+  - Tianyi You
+  - Wenmiao Ma
+  - Xiangyu Wang
+  - Jiaqi Zou
+  - Peng Sun
+  - Xuejie Ding
+  - Na Liu
+  - Jinglin Cao
+  - Huixia Ren
+  - Shusen Wang
+  publisher: Cell Systems
+  date: '2026-12-01'
+  link: https://doi.org/hcwc2w
+  image: https://i.ibb.co/cH2sqQ1/T2D.png
+  plugin: sources.py
+  file: sources.yaml
