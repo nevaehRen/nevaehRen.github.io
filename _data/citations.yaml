@@ -113,7 +113,7 @@
   orcid: 0000-0002-1761-6018
   plugin: sources.py
   file: sources.yaml
-  image: https://i.ibb.co/1YFyyHGz/ND-Pre-D-T2-D.png
+  image: https://i.ibb.co/cH2sqQ1/T2D.png
 - id: doi:10.1101/2025.08.09.669458
   title: "Glycemia Shift Pancreatic Islets Rhythmicity via \u03B4-\u03B1 Cell in vivo,\
     \ Impairment in Diabetes"
@@ -516,6 +516,6 @@
   publisher: Cell Systems
   date: '2026-12-01'
   link: https://doi.org/hcwc2w
-  image: https://i.ibb.co/cH2sqQ1/T2D.png
+  image: https://i.ibb.co/1YFyyHGz/ND-Pre-D-T2-D.png
   plugin: sources.py
   file: sources.yaml
