@@ -1,5 +1,5 @@
 ---
-title: Ren Lab Attends the 2026 Annual Conference of the Metabolic Biology Committee, CSBMB
+title: Ren Lab Attends the 2026 Annual Conference of the Metabolic Biology Committee CSBMB
 image: images/shanghaiyangsen.jpg
 author: yangsen
 tags: conference
